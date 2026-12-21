@@ -1,0 +1,15 @@
+{
+  "id_field": "product_id",
+  "text_fields": ["name", "description", "category", "brand", "color"],
+  "numeric_fields": ["price", "stock", "rating"],
+  "filter_fields": ["category", "brand", "color", "size"],
+  "display_fields": ["product_id", "name", "category", "brand", "price", "color", "size", "stock", "rating"],
+  "doc_summary": "\uc1fc\ud551\ubab0 \uc0c1\ud488 30\uac1c\uc758 \uce74\ud14c\uace0\ub9ac, \uac00\uaca9, \ube0c\ub79c\ub4dc, \uc0c9\uc0c1, \uc0ac\uc774\uc988, \uc7ac\uace0, \ud3c9\uc810, \uc124\uba85\uc744 \ub2f4\uc740 \uc0c1\ud488 \ubaa9\ub85d",
+  "default_top_k": 5,
+  "query_task": "Find shopping products matching user needs by category, brand, price, color, size, stock, rating, or description, and compute aggregates over products.",
+  "slug": "shopping-products",
+  "document": "shopping_products.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}

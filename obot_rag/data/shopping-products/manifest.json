@@ -1,0 +1,17 @@
+{
+  "obot_template_version": "1.0.0",
+  "slug": "shopping-products",
+  "embedding_mode": "obot",
+  "embedding_model": "obot-embed",
+  "dim": 1024,
+  "normalized": true,
+  "content_hash": "d8f50bac17f423e95d8b39bf58a3a6bd8c8f9a3d9a8d48c3fe41ae584e73248c",
+  "chunk_count": 30,
+  "shards": [
+    {
+      "file": "embeddings-000.f16.npy",
+      "rows": 30,
+      "sha256": "50f223969aa15d02dee8e191b17b3e4d422ec75b36eb36a67e62c4fec76fc9a0"
+    }
+  ]
+}
