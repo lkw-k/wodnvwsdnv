@@ -1,0 +1,6 @@
+{
+  "strategy": "record",
+  "max_chars": 600,
+  "overlap": 0,
+  "record_template": "[{product_id}] {name} | \uce74\ud14c\uace0\ub9ac: {category} | \ube0c\ub79c\ub4dc: {brand} | \uac00\uaca9: {price}\uc6d0 | \uc0c9\uc0c1: {color} | \uc0ac\uc774\uc988: {size} | \uc7ac\uace0: {stock} | \ud3c9\uc810: {rating} | \uc124\uba85: {description}"
+}
